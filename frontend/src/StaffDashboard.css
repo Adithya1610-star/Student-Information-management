@@ -1,0 +1,27 @@
+.staff-dashboard-container {
+  padding: 40px;
+  text-align: center;
+}
+
+.staff-dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 250px);
+  gap: 30px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.staff-card {
+  background: #0d5cc4;
+  padding: 40px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s;
+}
+
+.staff-card:hover {
+  transform: scale(1.05);
+  background: #0e6dd2;
+}

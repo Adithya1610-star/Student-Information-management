@@ -1,0 +1,32 @@
+.student-attendance-container {
+  padding: 30px;
+  color: white;
+}
+
+.attendance-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.attendance-card {
+  background: #1f1f1f;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.not-updated {
+  color: #ff4d4d;
+}
+
+.low {
+  color: red;
+  font-weight: bold;
+}
+
+.ok {
+  color: lightgreen;
+  font-weight: bold;
+}
